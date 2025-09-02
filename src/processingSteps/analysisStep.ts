@@ -13,7 +13,7 @@ class AnalysisStep implements ProcessingStep {
 	description = "Count words, characters, sentences";
 	process(textInput: TextData): TextData {
 		const startTime = Date.now();
-		let sentencesCount = textInput.currentText.split(/[.azw,?\n]/).length;
+		let sentencesCount = textInput.currentText.split(/[.,?\n]/).length;
 		let words = textInput.currentText.split(/[\s\n]+/);
 		let wordsCount = words.length;
 		let charsCount = words.reduce((total: number, current) => {
