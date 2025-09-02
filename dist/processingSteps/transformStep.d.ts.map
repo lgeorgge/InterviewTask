@@ -1,0 +1,1 @@
+{"version":3,"file":"transformStep.d.ts","sourceRoot":"","sources":["../../src/processingSteps/transformStep.ts"],"names":[],"mappings":"AAAA;;;GAGG;AAEH,OAAO,KAAK,EAAE,QAAQ,EAAE,cAAc,EAAE,MAAM,gBAAgB,CAAC;AAE/D,cAAM,aAAc,YAAW,cAAc;IAC5C,IAAI,SAAe;IAEnB,WAAW,SAAyD;IAEpE,OAAO,CAAC,SAAS,EAAE,QAAQ,GAAG,QAAQ;CAkBtC;AACD,eAAe,aAAa,CAAC"}
